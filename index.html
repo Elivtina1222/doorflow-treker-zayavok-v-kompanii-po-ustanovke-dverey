@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DoorFlow — трекер заявок компании по установке дверей</title>
+  <meta name="description" content="Канбан-трекер заявок: замеры, бригады, договоры и оплаты. MVP по техническому заданию компании по установке дверей.">
+  <link rel="icon" type="image/jpeg" href="Logo.jpg">
+  <link rel="apple-touch-icon" href="Logo.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">
+          <img src="Logo.jpg" alt="Логотип компании" width="42" height="42" decoding="async">
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">DoorFlow</div>
+          <div class="brand-sub">трекер заявок</div>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav" aria-label="Разделы трекера"></nav>
+
+      <div class="sidebar-foot">
+        <div class="role-card" id="role-card"></div>
+        <button class="ghost-btn" id="btn-data" type="button">
+          <span class="ghost-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          Данные и резервная копия
+        </button>
+        <p class="sidebar-note">MVP · Этап 1–2<br>Данные хранятся в браузере</p>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <button class="mobile-menu" id="btn-menu" type="button" aria-label="Меню">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <div class="page-head">
+          <h1 id="page-title">Доска заявок</h1>
+          <p id="page-subtitle">Все заявки компании</p>
+        </div>
+        <div class="top-actions">
+          <label class="search" id="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <input id="search" type="search" placeholder="Поиск: клиент, №, адрес…" autocomplete="off">
+          </label>
+          <div class="bell-wrap">
+            <button class="icon-btn" id="btn-bell" type="button" aria-label="Уведомления">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M6.5 10a5.5 5.5 0 1 1 11 0c0 4 1.5 5.5 1.5 5.5H5S6.5 14 6.5 10Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M10 19a2.2 2.2 0 0 0 4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              <span class="bell-badge" id="bell-count" hidden>0</span>
+            </button>
+            <div class="bell-panel" id="bell-panel" hidden></div>
+          </div>
+          <div class="role-select-wrap">
+            <span class="role-dot" id="role-dot"></span>
+            <select id="role-select" aria-label="Роль пользователя"></select>
+          </div>
+          <button class="btn btn-primary" id="btn-create" type="button">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Новая заявка</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="main" class="main" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <div class="sidebar-scrim" id="sidebar-scrim"></div>
+
+  <script src="js/xlsx.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
