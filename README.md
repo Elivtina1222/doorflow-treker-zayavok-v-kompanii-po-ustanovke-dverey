@@ -129,21 +129,21 @@ MVP намеренно не содержит серверной части. Эт
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="image/Ustanovka_dverey_doska_zajavok.png" alt="Доска заявок" width="100%">
+      <a href="image/Ustanovka_dverey_doska_zajavok.png"><img src="image/Ustanovka_dverey_doska_zajavok.png" alt="Доска заявок" width="100%"></a>
       <br><b>Доска заявок</b><br>7 колонок статусов, слоты замера и установки, таймеры прямо на карточках
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="image/Ustanovka_dverey_kalendar_zamerov.png" alt="Календарь замеров" width="100%">
+      <a href="image/Ustanovka_dverey_kalendar_zamerov.png"><img src="image/Ustanovka_dverey_kalendar_zamerov.png" alt="Календарь замеров" width="100%"></a>
       <br><b>Календарь замеров</b><br>4 фиксированных окна × 2 замерщика, подтверждение и перенос слотов
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="image/Ustanovka_dverey_reestr_buxgaltera.png" alt="Реестр бухгалтера" width="100%">
+      <a href="image/Ustanovka_dverey_reestr_buxgaltera.png"><img src="image/Ustanovka_dverey_reestr_buxgaltera.png" alt="Реестр бухгалтера" width="100%"></a>
       <br><b>Реестр бухгалтера</b><br>Договоры и оплаты, ручная фиксация, выгрузка XLSX и CSV
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="image/Ustanovka_dverey_churnal_izmeneniy.png" alt="Журнал изменений" width="100%">
+      <a href="image/Ustanovka_dverey_churnal_izmeneniy.png"><img src="image/Ustanovka_dverey_churnal_izmeneniy.png" alt="Журнал изменений" width="100%"></a>
       <br><b>Журнал изменений</b><br>Кто, когда и что изменил: статусы, слоты, договоры, оплаты
     </td>
   </tr>
