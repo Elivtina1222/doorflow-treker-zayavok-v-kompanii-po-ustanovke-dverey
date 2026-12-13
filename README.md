@@ -6,7 +6,7 @@
 
 ![Интерфейс DoorFlow — канбан заявок](docs/preview.png)
 
-**Онлайн-демо:** [elivtina1222.github.io/doorflow-tracker](https://elivtina1222.github.io/doorflow-tracker/)
+**Онлайн-демо:** [elivtina1222.github.io/doorflow-treker-zayavok-v-kompanii-po-ustanovke-dverey](https://elivtina1222.github.io/doorflow-treker-zayavok-v-kompanii-po-ustanovke-dverey/)
 
 Стек: HTML, CSS, vanilla JavaScript, `localStorage`. Без фреймворков, npm-зависимостей и сборки.
 
